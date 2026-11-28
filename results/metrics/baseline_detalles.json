@@ -1,0 +1,109 @@
+{
+  "modelo": "TF-IDF + Regresión Logística",
+  "seed": 42,
+  "tamanos": {
+    "train": 2412,
+    "val": 426,
+    "test": 715
+  },
+  "tfidf": {
+    "lowercase": true,
+    "strip_accents": "unicode",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.95,
+    "sublinear_tf": true
+  },
+  "vocabulario": 26476,
+  "regresion_logistica": {
+    "C": 0.5,
+    "penalty": "l2",
+    "solver": "liblinear"
+  },
+  "busqueda_C_en_val": [
+    {
+      "C": 0.01,
+      "accuracy": 0.5235,
+      "precision": 0.5235,
+      "recall": 1.0,
+      "f1": 0.6872
+    },
+    {
+      "C": 0.1,
+      "accuracy": 0.7066,
+      "precision": 0.6623,
+      "recall": 0.8969,
+      "f1": 0.7619
+    },
+    {
+      "C": 0.5,
+      "accuracy": 0.7582,
+      "precision": 0.7542,
+      "recall": 0.7982,
+      "f1": 0.7756
+    },
+    {
+      "C": 1.0,
+      "accuracy": 0.7606,
+      "precision": 0.7619,
+      "recall": 0.7892,
+      "f1": 0.7753
+    },
+    {
+      "C": 2.0,
+      "accuracy": 0.7512,
+      "precision": 0.76,
+      "recall": 0.7668,
+      "f1": 0.7634
+    },
+    {
+      "C": 5.0,
+      "accuracy": 0.7512,
+      "precision": 0.7577,
+      "recall": 0.7713,
+      "f1": 0.7644
+    },
+    {
+      "C": 10.0,
+      "accuracy": 0.7441,
+      "precision": 0.7522,
+      "recall": 0.7623,
+      "f1": 0.7572
+    },
+    {
+      "C": 100.0,
+      "accuracy": 0.7488,
+      "precision": 0.7613,
+      "recall": 0.7578,
+      "f1": 0.7596
+    }
+  ],
+  "metricas_val": {
+    "accuracy": 0.7582,
+    "precision": 0.7542,
+    "recall": 0.7982,
+    "f1": 0.7756
+  },
+  "metricas_test": {
+    "accuracy": 0.7007,
+    "precision": 0.6742,
+    "recall": 0.813,
+    "f1": 0.7371
+  },
+  "matriz_confusion_test": {
+    "orden": "[[VN, FP], [FN, VP]] (filas = real, columnas = predicción)",
+    "valores": [
+      [
+        201,
+        145
+      ],
+      [
+        69,
+        300
+      ]
+    ]
+  }
+}
