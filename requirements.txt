@@ -1,5 +1,7 @@
 accelerate
+bertviz>=1.4.0
 datasets
+gradio>=4.0.0
 matplotlib
 numpy
 pandas
