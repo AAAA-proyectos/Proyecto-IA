@@ -18,3 +18,6 @@ Implementación de un modelo de Inteligencia Artificial basado en la arquitectur
 1. Abrir el archivo `.ipynb` dentro de `codigo/` en Google Colab.
 2. Cargar el archivo de datos ubicado en la carpeta `dataset/`.
 3. Ejecutar las celdas en orden para entrenar el modelo, generar la matriz de confusión y visualizar los resultados.
+
+## modelo_entrenado
+https://drive.google.com/drive/folders/1MP9JUC1sMrrj17dBsCSYVJygh9qnc6B7?usp=drive_link
