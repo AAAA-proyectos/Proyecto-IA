@@ -9,7 +9,7 @@ Proyecto final de **Inteligencia Artificial** orientado al desarrollo, evaluaci�
 ## Integrantes
 
 - Alexander Chávez Guzmán
-- Alan Xotla
+- Alan Gerardo Xotla
 - Andres Priciliano Flores
 - Axel Ayala Trejo
 - Axel Breña Ruiz
